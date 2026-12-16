@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>プライバシーポリシー - パス手帳</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "BIZ UDGothic", sans-serif;
+            line-height: 1.7;
+            color: #1D1C16;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #FAF8F2;
+        }
+        .card {
+            background: #FFFFFF;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            border: 1px solid #E7E2D9;
+        }
+        h1 {
+            color: #022448;
+            border-bottom: 2px solid #E7E2D9;
+            padding-bottom: 12px;
+            font-size: 1.8rem;
+            margin-top: 0;
+        }
+        .app-subtitle {
+            font-size: 1.15rem;
+            color: #43474E;
+            font-weight: normal;
+        }
+        .badge {
+            display: inline-block;
+            background-color: #AEF1C8;
+            color: #002111;
+            font-size: 0.85rem;
+            font-weight: bold;
+            padding: 4px 12px;
+            border-radius: 9999px;
+            margin-bottom: 8px;
+        }
+        .meta-date {
+            font-size: 0.9rem;
+            color: #43474E;
+            margin-top: 4px;
+        }
+        h2 {
+            color: #022448;
+            font-size: 1.15rem;
+            margin-top: 28px;
+            background: #F2EDE5;
+            padding: 8px 12px;
+            border-left: 4px solid #022448;
+        }
+        p {
+            margin: 10px 0;
+        }
+        ul {
+            margin: 10px 0;
+            padding-left: 22px;
+        }
+        li {
+            margin: 6px 0;
+        }
+        .contact-box {
+            background: #F8F3EA;
+            border: 1px solid #C4C6CF;
+            padding: 16px;
+            border-radius: 8px;
+            margin-top: 12px;
+        }
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 0.8rem;
+            color: #43474E;
+        }
+        a {
+            color: #022448;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1>プライバシーポリシー<br><span class="app-subtitle">パス手帳（PassTecho）</span></h1>
+
+    <div>
+        <span class="badge">データ収集・外部送信なし（完全オフライン設計）</span>
+    </div>
+    <p>パス手帳（以下「本アプリ」）は、お客様の大切な認証情報を安全にお守りするため、インターネット通信を行わない完全オフライン設計を採用しています。</p>
+    <p class="meta-date">制定日：2026年12月16日</p>
+
+    <h2>【1. 情報の収集および外部送信について】</h2>
+    <p>本アプリは、Android のインターネット通信権限（INTERNET）を一切使用していません。</p>
+    <p>お客様が本アプリに登録したサービス名・ID・パスワード・URL・自由メモをはじめ、端末識別情報、位置情報、利用履歴、クラッシュログ等のいかなる情報も、開発者または第三者のサーバーへ送信・収集・共有されることはありません。</p>
+    <p>また、本アプリには広告配信SDKおよびアクセス解析ツールは一切組み込まれていません。</p>
+
+    <h2>【2. データの保存場所とセキュリティ保護】</h2>
+    <p>本アプリに入力されたすべてのデータは、お客様の Android 端末内の専用領域にのみ保存されます。</p>
+    <ul>
+        <li><strong>データベース暗号化：</strong>保存データは AES-256 方式により暗号化され、暗号鍵はハードウェア保護された Android Keystore を用いて安全に管理されます。</li>
+        <li><strong>画面保護：</strong>アプリ表示中は OS のセキュリティ機能により、スクリーンショット撮影およびタスク一覧画面でのサムネイル表示が制限されます。</li>
+        <li><strong>クリップボード保護：</strong>コピーしたパスワードは、設定された時間の経過後にクリップボードから自動的に消去されます。</li>
+    </ul>
+
+    <h2>【3. 生体認証（指紋・顔認証）の取り扱い】</h2>
+    <p>本アプリはロック解除の利便性向上のため、Android OS 標準の生体認証機能を利用できます。</p>
+    <p>生体認証の照合処理はすべて Android システム側で完結しており、本アプリがお客様の指紋データや顔画像等の生体情報そのものを取得・保存・閲覧することは一切ありません。</p>
+
+    <h2>【4. バックアップ出力および外部アプリ連携】</h2>
+    <p>お客様ご自身の操作により「パスワード付きPDF出力」または「引継ぎ用バックアップファイル（.ptb）」を実行した場合、本アプリは端末内で暗号化ファイルを生成し、Android 標準の共有機能（共有シート）へファイルを受け渡します。</p>
+    <p>共有先（端末内ストレージ、メールアプリ、クラウドストレージ等）でのファイル管理および保管については、お客様ご自身の責任において行ってください。</p>
+    <p>また、詳細画面から登録URLを開く操作を行った場合は、端末の標準ブラウザアプリへURLが引き渡されます。</p>
+
+    <h2>【5. 免責事項（暗証番号・バックアップの管理）】</h2>
+    <p>本アプリは外部サーバーにデータを一切保存しない構造のため、以下の情報を紛失・忘却された場合、開発者側でデータを復元または解除することは技術的に不可能です。</p>
+    <ul>
+        <li>アプリ起動時の暗証番号（PIN）</li>
+        <li>機種変更・引継ぎ用ファイル（.ptb）の合言葉</li>
+        <li>パスワード付きPDFを開くためのパスワード</li>
+    </ul>
+    <p>端末の故障・紛失・機種変更に備え、定期的にバックアップファイルを作成し、安全な場所へ保管することを強く推奨します。本アプリの利用または利用不能により生じた損害について、開発者は法令上の責任がある場合を除き一切の責任を負いません。</p>
+
+    <h2>【6. プライバシーポリシーの変更】</h2>
+    <p>本プライバシーポリシーの内容は、法令の改正や本アプリの機能改善に伴い、予告なく改定されることがあります。重要な変更がある場合は、アプリアップデート時の案内または本ページにてお知らせします。</p>
+
+    <h2>【7. お問い合わせ先】</h2>
+    <div class="contact-box">
+        <p>本アプリに関するご意見、お問い合わせは下記までご連絡ください。</p>
+        <p><strong>開発者名：</strong> orishin</p>
+        <p><strong>連絡先：</strong> <a href="mailto:orm4n5@gmail.com">orm4n5@gmail.com</a></p>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 orishin. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
